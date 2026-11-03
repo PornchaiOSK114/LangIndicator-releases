@@ -1,51 +1,64 @@
 # LangIndicator
 
-**ป้ายบอกภาษาคีย์บอร์ด (ไทย/ENG) ลอยใต้จุดที่กำลังพิมพ์ — ไม่ลืมสลับภาษาอีกต่อไป**
+**ป้ายบอกภาษาและ Caps Lock ใกล้จุดพิมพ์ สำหรับ Windows 11**  
+**A floating keyboard-language and Caps Lock badge for Windows 11**
 
-**Floating keyboard-language badge (Thai/ENG) right under your text cursor — never type in the wrong language again**
+ช่วยให้สังเกตภาษาก่อนพิมพ์ / See the current input language before you type.
 
-สำหรับ Windows 11 (รองรับ Windows 10) | For Windows 11 (Windows 10 supported)
+## ดาวน์โหลด / Download
 
----
+**[ดาวน์โหลดเวอร์ชันล่าสุด / Download latest release](https://github.com/PornchaiOSK114/LangIndicator-releases/releases/latest)**
 
-## 📥 ดาวน์โหลด / Download
+รุ่น **1.2.0**: เลือก `LangIndicator_Setup_1.2.0.exe` เพื่อติดตั้ง หรือ `LangIndicator.exe`
+เพื่อลองรันโดยไม่ติดตั้ง ปิดรุ่นเดิมจากไอคอนข้างนาฬิกาก่อนเปิดรุ่นใหม่
 
-**[⬇ ดาวน์โหลดเวอร์ชันล่าสุด / Download latest version](../../releases/latest)**
+Version **1.2.0**: download `LangIndicator_Setup_1.2.0.exe` to install, or
+`LangIndicator.exe` to run without installation. Exit the previous version from its
+tray menu first. Python is not required.
 
-ดาวน์โหลดไฟล์ `LangIndicator_Setup_x.x.x.exe` จากหน้า Releases แล้วดับเบิลคลิกติดตั้ง
+ไฟล์ยังไม่มีลายเซ็นดิจิทัล Windows อาจแสดงคำเตือน ให้ตรวจว่าเป็นไฟล์จากแหล่งที่ไว้ใจก่อนเปิด
+และตรวจ SHA-256 เทียบกับ `SHA256SUMS.txt` ใน Release ได้
 
-Download `LangIndicator_Setup_x.x.x.exe` from the Releases page and double-click to install.
+The application is not code-signed. Windows may show a warning; verify the source
+before running it. Release assets include `SHA256SUMS.txt` for integrity checks.
 
-> ถ้า Windows ขึ้นจอฟ้า "Windows protected your PC" ให้คลิก **More info → Run anyway**
-> (ขึ้นเพราะโปรแกรมยังไม่ได้จดทะเบียนใบรับรองกับ Microsoft — ไม่ใช่ไวรัส)
->
-> If Windows shows "Windows protected your PC", click **More info → Run anyway**
-> (this appears because the app is not code-signed yet — it is not malware)
+## มีอะไรใหม่ / What's new in 1.2.0
 
-## ✨ จุดเด่น / Features
+- แสดง `CAPS` เมื่อเปิด Caps Lock รวมกรณีเปิดค้างก่อนเริ่มโปรแกรม  
+  Shows `CAPS` when Caps Lock is on, including at startup.
+- สีไทย/อังกฤษแยกกัน พร้อมสีพื้นและอักษร CAPS ที่ปรับได้  
+  Separate Thai/English colors and customizable CAPS colors.
+- เน้นขอบชั่วคราวเมื่อสถานะเปลี่ยน เพื่อให้สังเกตง่ายขึ้น  
+  Briefly highlights changes in language or Caps Lock state.
+- ตรวจตำแหน่งพิมพ์ในเธรดแยก และทิ้งผลเก่าหลังเปลี่ยนช่องพิมพ์  
+  Runs caret detection off the UI thread and discards obsolete focus results.
+- ถ้ายืนยันภาษาไม่ได้จะแสดง `?`  
+  Displays `?` when the target input language cannot be confirmed.
+- ปรับสี ขนาด ระยะขอบ ความทึบ และโหมดตามขีดพิมพ์/เมาส์ได้  
+  Customize colors, size, padding, opacity and caret/mouse placement.
 
-- ป้ายบอกภาษาโผล่ใต้ขีดพิมพ์ (text caret) ทันทีที่คลิกเข้าช่องพิมพ์ — เห็นก่อนพิมพ์
-  Language badge appears under the text caret the moment you click into a text field
-- กดสลับภาษา (`Alt+Shift` / `Win+Space`) ป้ายเปลี่ยนตามทันที
-  Badge updates instantly when you switch input language
-- รองรับทุกคู่ภาษา ไม่ใช่แค่ไทย/อังกฤษ (ZH, JA, KO, ... อัตโนมัติ)
-  Works with any language pair, not just Thai/English
-- ปรับสี ขนาด ความทึบ ได้จากหน้าตั้งค่า / Customizable colors, size, opacity
-- เบามาก ไม่ใช้อินเทอร์เน็ต **ไม่เก็บข้อมูลการพิมพ์ใด ๆ**
-  Lightweight, fully offline, **never logs your keystrokes**
+![ป้ายภาษาไทยพร้อม Caps Lock / Thai badge with Caps Lock](images/thai-caps.png)
 
-## 📖 คู่มือการใช้งาน / User manual
+## คู่มือ / Guides
 
-อ่านได้ที่ [USER_GUIDE.md](USER_GUIDE.md) — ติดตั้ง การใช้งาน การตั้งค่า การถอนโปรแกรม
+- [คู่มือภาษาไทย: ติดตั้ง ใช้งาน ตั้งค่า และถอนโปรแกรม](USER_GUIDE.md)
+- [English user guide](USER_GUIDE_EN.md)
+- [Release notes 1.2.0](RELEASE_NOTES_1.2.0.md)
 
-## ☕ สนับสนุนผู้พัฒนา / Support the developer
+ทดสอบบน Windows 11; บางแอปอาจไม่เปิดเผยตำแหน่งพิมพ์ ให้ลองโหมด `ibeam` หรือ `always`
+CAPS บอกสถานะล็อก ไม่รับรองว่าอักษรถัดไปเป็นตัวใหญ่ เพราะยังขึ้นกับ Shift และแอป
+โปรแกรมไม่แก้ข้อความหรือเลือกภาษาที่ตั้งใจให้โดยอัตโนมัติ และไม่บันทึกข้อความที่พิมพ์
 
-ถ้าแอพนี้ทำให้พิมพ์งานผิดน้อยลง เลี้ยงกาแฟเป็นกำลังใจผู้พัฒนาได้ครับ —
-เปิดเมนู "สนับสนุนผู้พัฒนา ☕" ในแอพ (PromptPay) หรือ [Ko-fi](https://ko-fi.com/krutee)
+Tested on Windows 11. Some applications do not expose their caret; use `ibeam` or
+`always` mode in those cases. CAPS indicates lock state, not a guarantee of uppercase
+output. The app does not infer your intended language, edit your text, or log typed text.
+Mixed-DPI setups and individual applications may need additional testing.
 
-If this app helps you make fewer typing mistakes, you can buy the developer a coffee via [Ko-fi](https://ko-fi.com/krutee)
+## สนับสนุนผู้พัฒนา / Support
 
----
+เปิดเมนู Donate ในแอปสำหรับ PromptPay หรือสนับสนุนผ่าน [Ko-fi](https://ko-fi.com/krutee)
 
-ออกแบบและสร้างโดย พรชัย ครองธรรมชาติ | Designed & built by Pornchai Krongthammachart
+Use the app's Donate menu for PromptPay, or support the developer on [Ko-fi](https://ko-fi.com/krutee).
+
+ออกแบบและสร้างโดย พรชัย ครองธรรมชาติ / Designed and built by Pornchai Krongthammachart  
 ติดต่อ / Contact: teenoy@hotmail.com
