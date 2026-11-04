@@ -9,10 +9,10 @@
 
 **[ดาวน์โหลดเวอร์ชันล่าสุด / Download latest release](https://github.com/PornchaiOSK114/LangIndicator-releases/releases/latest)**
 
-รุ่น **1.2.0**: เลือก `LangIndicator_Setup_1.2.0.exe` เพื่อติดตั้ง หรือ `LangIndicator.exe`
+รุ่น **1.2.1**: เลือก `LangIndicator_Setup_1.2.1.exe` เพื่อติดตั้ง หรือ `LangIndicator.exe`
 เพื่อลองรันโดยไม่ติดตั้ง ปิดรุ่นเดิมจากไอคอนข้างนาฬิกาก่อนเปิดรุ่นใหม่
 
-Version **1.2.0**: download `LangIndicator_Setup_1.2.0.exe` to install, or
+Version **1.2.1**: download `LangIndicator_Setup_1.2.1.exe` to install, or
 `LangIndicator.exe` to run without installation. Exit the previous version from its
 tray menu first. Python is not required.
 
@@ -22,7 +22,18 @@ tray menu first. Python is not required.
 The application is not code-signed. Windows may show a warning; verify the source
 before running it. Release assets include `SHA256SUMS.txt` for integrity checks.
 
-## มีอะไรใหม่ / What's new in 1.2.0
+## มีอะไรใหม่ / What's new in 1.2.1
+
+- ป้องกันคำสั่งปิดหน้าต่างป้ายจากการปิดทั้งโปรแกรม  
+  Prevents badge-window close requests from terminating the app.
+- เปิดส่วนแสดงผลกลับเมื่อหยุดผิดปกติ โดยจำกัดจำนวนครั้ง  
+  Restarts an unexpectedly stopped UI with a bounded retry policy.
+- เลือกออกจากโปรแกรมผ่านเมนู tray แล้วยังปิดตามปกติ  
+  Explicit tray Exit still closes normally.
+- เพิ่ม log เพื่อช่วยตรวจกรณีป้ายหรือไอคอนหาย  
+  Adds lifecycle and error logs to help diagnose disappearing badges or icons.
+
+## ความสามารถหลัก / Main features
 
 - แสดง `CAPS` เมื่อเปิด Caps Lock รวมกรณีเปิดค้างก่อนเริ่มโปรแกรม  
   Shows `CAPS` when Caps Lock is on, including at startup.
@@ -43,7 +54,7 @@ before running it. Release assets include `SHA256SUMS.txt` for integrity checks.
 
 - [คู่มือภาษาไทย: ติดตั้ง ใช้งาน ตั้งค่า และถอนโปรแกรม](USER_GUIDE.md)
 - [English user guide](USER_GUIDE_EN.md)
-- [Release notes 1.2.0](RELEASE_NOTES_1.2.0.md)
+- [Release notes 1.2.1](RELEASE_NOTES_1.2.1.md)
 
 ทดสอบบน Windows 11; บางแอปอาจไม่เปิดเผยตำแหน่งพิมพ์ ให้ลองโหมด `ibeam` หรือ `always`
 CAPS บอกสถานะล็อก ไม่รับรองว่าอักษรถัดไปเป็นตัวใหญ่ เพราะยังขึ้นกับ Shift และแอป

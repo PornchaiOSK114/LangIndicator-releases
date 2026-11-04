@@ -1,9 +1,9 @@
-# LangIndicator 1.2.0 — User guide
+# LangIndicator 1.2.1 — User guide
 
 ## Install or upgrade
 
 1. Exit the previous version from the LangIndicator tray icon beside the clock.
-2. Download `LangIndicator_Setup_1.2.0.exe` from the latest Release.
+2. Download `LangIndicator_Setup_1.2.1.exe` from the latest Release.
 3. Run the installer. It installs for the current Windows user; Python is not needed.
 4. The installer enables startup with Windows and offers to launch the app when finished.
 
@@ -60,3 +60,16 @@ Uninstallation removes the startup entry and settings folder. Back up
 `%APPDATA%\LangIndicator\config.json` first if you want to retain your preferences.
 For a standalone EXE, exit the app and delete the EXE. Delete only its settings folder
 separately if you also want to remove settings.
+
+## Recovery in 1.2.1
+
+If the UI process stops unexpectedly, a supervisor attempts to restart it, with at most
+three retries in a rolling 60 seconds. Repeated failures beyond that limit produce a
+message instead of an endless restart loop. Explicit Exit from the tray is not restarted.
+
+Task Manager may show several LangIndicator processes for the supervisor and UI.
+Only one badge and tray icon should be displayed.
+
+If the issue recurs, note the approximate time and application in use. Diagnostic files
+are in `%APPDATA%\LangIndicator`: `LangIndicator.log`, `supervisor.log`, and
+`native-crash.log`. These logs do not record typed text.

@@ -1,11 +1,11 @@
-# LangIndicator — คู่มือผู้ใช้ 1.2.0
+# LangIndicator — คู่มือผู้ใช้ 1.2.1
 
-อัปเดต 3 พฤศจิกายน 2026 · พัฒนาโดย พรชัย ครองธรรมชาติ · teenoy@hotmail.com
+อัปเดต 4 พฤศจิกายน 2026 · พัฒนาโดย พรชัย ครองธรรมชาติ · teenoy@hotmail.com
 
 ## ติดตั้งหรืออัปเกรด
 
 1. ปิดรุ่นเดิมผ่านไอคอน LangIndicator ข้างนาฬิกา → ออกจากโปรแกรม
-2. เปิด `LangIndicator_Setup_1.2.0.exe` จาก [หน้า Releases](https://github.com/PornchaiOSK114/LangIndicator-releases/releases/latest)
+2. เปิด `LangIndicator_Setup_1.2.1.exe` จาก [หน้า Releases](https://github.com/PornchaiOSK114/LangIndicator-releases/releases/latest)
 3. ทำตามขั้นตอนติดตั้งสำหรับผู้ใช้ปัจจุบัน ไม่ต้องมี Python
 4. ตัวติดตั้งตั้งให้เปิดพร้อม Windows และมีตัวเลือกเปิดโปรแกรมหลังติดตั้ง
 
@@ -65,3 +65,16 @@ Windows Settings → Apps → Installed apps → LangIndicator → Uninstall
 
 รัน EXE โดยตรง: ออกจากโปรแกรมแล้วลบ EXE ได้ หากต้องการลบค่าด้วย ให้ลบเฉพาะ
 `%APPDATA%\LangIndicator` หลังสำรองสิ่งที่ต้องการเก็บ
+
+## การกู้คืนในรุ่น 1.2.1
+
+หากส่วนแสดงผลหยุดผิดปกติ โปรแกรมจะพยายามเปิดกลับอัตโนมัติ สูงสุด 3 ครั้งใน 60 วินาที
+หากหยุดซ้ำเกินกำหนดจะแจ้งให้เปิดใหม่และส่ง log ให้ตรวจสอบ การเลือก **ออกจากโปรแกรม**
+จากไอคอนข้างนาฬิกาจะปิดตามปกติ ไม่เปิดกลับเอง
+
+Task Manager อาจแสดงหลายโปรเซสชื่อ LangIndicator.exe เพราะมีตัวดูแลและส่วนแสดงผล
+โปรแกรมยังแสดงป้ายและไอคอนเพียงชุดเดียว
+
+หากปัญหาเกิดอีก ให้แจ้งเวลาประมาณที่หายและชื่อแอปที่กำลังใช้ พร้อมไฟล์ใน
+`%APPDATA%\LangIndicator`: `LangIndicator.log`, `supervisor.log`, `native-crash.log`
+log เหล่านี้ไม่บันทึกข้อความที่พิมพ์
